@@ -10,5 +10,5 @@
 [mitm] 
 hostname = wx.17u.cn
 ********************************/
-var body=$response.body.replaceAll(/"公务舱"/g,"经济舱");
+var body=$response.body.replaceAll("公务舱","经济舱");
 $done({body});
