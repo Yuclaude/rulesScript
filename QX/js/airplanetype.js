@@ -9,7 +9,7 @@
 
 ^https:\/\/wx\.17u\.cn\/mihawkapi\/bto\/querypanel url reject-200
 
-^https:\/\/file\.40017\.cn\/flightbehind\/polariswechat\/b\.3893\.4e727945\.chunk\.js url reject-200
+
 
 
 ^https:\/\/wx\.17u\.cn\/flightorderdetail\/order\/querydetailcoreinfo url script-response-body https://raw.githubusercontent.com/Yuclaude/rewrite/main/QX/js/airplanetype.js
