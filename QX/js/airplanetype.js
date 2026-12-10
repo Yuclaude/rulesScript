@@ -12,7 +12,7 @@
 
 
 
-^https:\/\/wx\.17u\.cn\/flightorderdetail\/order\/querydetailcoreinfo url script-response-body https://raw.githubusercontent.com/Yuclaude/rewrite/main/QX/js/airplanetype.js
+^https:\/\/wx\.17u\.cn\/flightorderdetail\/order\/querydetailcoreinfo url script-response-body https://raw.githubusercontent.com/Yuclaude/rulesScript/main/QX/js/airplanetype.js
 [mitm] 
 hostname = wx.17u.cn
 ********************************/
