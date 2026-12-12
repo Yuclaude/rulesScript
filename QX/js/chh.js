@@ -6,7 +6,7 @@
 [rewrite_local]
 
 
-https:\/\/(xcxapi\.chuanghehui\.com\/app\/publicCourse\/detail|api\.chuanghehui\.com\/api\/cli\/member\/home|api\.chuanghehui\.com\/api\/cli\/post|api\.chuanghehui\.com\/api\/cli\/member\/my) url script-response-body https://raw.githubusercontent.com/Yuclaude/rewrite/main/QX/js/chh.js
+https:\/\/(xcxapi\.chuanghehui\.com\/app\/publicCourse\/detail|api\.chuanghehui\.com\/api\/cli\/member\/home|api\.chuanghehui\.com\/api\/cli\/post|api\.chuanghehui\.com\/api\/cli\/member\/my) url script-response-body https://raw.githubusercontent.com/Yuclaude/rulesScript/main/QX/js/chh.js
 https://api.chuanghehui.com/api/cli/post url 302 https://t.me/chxm1023
 [mitm] 
 
