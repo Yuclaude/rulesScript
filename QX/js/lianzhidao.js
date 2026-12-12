@@ -6,7 +6,7 @@
 
 
 [rewrite_local]
-^http?:\/\/api\.lianzhidao123\.com\/v2\/account.*? url script-response-body https://raw.githubusercontent.com/Yuclaude/rewrite/main/QX/js/lianzhidao.js
+^http?:\/\/api\.lianzhidao123\.com\/v2\/account.*? url script-response-body https://raw.githubusercontent.com/Yuclaude/rulesScript/main/QX/js/lianzhidao.js
 
 
 [mitm]
