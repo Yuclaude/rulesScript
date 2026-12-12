@@ -6,8 +6,8 @@ time:2023.10.8
 [rewrite_local]
 
 
-https://poetry.nanxiani.cn/api/User/loginUserInfo url script-response-body https://raw.githubusercontent.com/Yuclaude/rewrite/main/QX/js/changxiangsi.js
-^http[s]?:\/\/poetry.nanxiani.cn\/api\/study\/* url script-response-body https://raw.githubusercontent.com/Yuclaude/rewrite/main/QX/js/changxiangsi2.js
+https://poetry.nanxiani.cn/api/User/loginUserInfo url script-response-body https://raw.githubusercontent.com/Yuclaude/rulesScript/main/QX/js/changxiangsi.js
+^http[s]?:\/\/poetry.nanxiani.cn\/api\/study\/* url script-response-body https://raw.githubusercontent.com/Yuclaude/rulesScript/main/QX/js/changxiangsi2.js
 [mitm]
 hostname = poetry.nanxiani.cn
 
