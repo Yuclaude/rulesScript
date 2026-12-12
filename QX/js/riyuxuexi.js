@@ -4,7 +4,7 @@
 [rewrite_local]
 
 
-http://api.528529.com/apple_product/ url script-response-body https://raw.githubusercontent.com/Yuclaude/rewrite/main/QX/js/riyuxuexi.js
+http://api.528529.com/apple_product/ url script-response-body https://raw.githubusercontent.com/Yuclaude/rulesScript/main/QX/js/riyuxuexi.js
 
 [mitm] 
 
